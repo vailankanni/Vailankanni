@@ -1,4 +1,4 @@
-! [banner](banner-dark-notext.png)
+![banner](banner-dark-notext.png)
 
 ## Publications
 - Ahn, C., Park, H., **Rodrigues, V. L.**, & Dignon, G. L. (2026). *Palindrome Presence, Location, and Structural Context Are Predictive of RNA Self-Association.* Preprint. https://doi.org/10.64898/2026.11.05.764733
